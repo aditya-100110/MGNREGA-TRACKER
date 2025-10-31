@@ -1,0 +1,7 @@
+[
+  { "district": "lucknow", "lat": 26.85, "lon": 80.95 },
+  { "district": "kanpur nagar", "lat": 26.47, "lon": 80.35 },
+  { "district": "varanasi", "lat": 25.32, "lon": 82.98 },
+  { "district": "agra", "lat": 27.18, "lon": 78.02 },
+  { "district": "prayagraj", "lat": 25.45, "lon": 81.85 }
+]
